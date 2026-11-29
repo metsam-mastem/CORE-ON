@@ -1,0 +1,38 @@
+{
+  "id": "example-en-translator-edition-v1",
+  "title": "Example translation edition",
+  "language": "en",
+  "resource_type": "translation",
+  "source": {
+    "provider": "publisher-or-project",
+    "canonical_url": "https://example.org/source",
+    "retrieved_at": "2026-11-30T00:00:00Z"
+  },
+  "edition": {
+    "version": "1.0",
+    "title": "Exact edition title",
+    "creator": "Translator or author"
+  },
+  "rights": {
+    "status": "rights_pending",
+    "license": "UNVERIFIED",
+    "attribution": "Pending verification"
+  },
+  "coverage": {
+    "status": "incomplete",
+    "declared_units": 6236,
+    "present_units": 0
+  },
+  "files": [
+    {
+      "path": "data/corpus/example.txt",
+      "sha256": "replace-with-64-character-lowercase-sha256"
+    }
+  ],
+  "review": {
+    "content_status": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": []
+  }
+}
