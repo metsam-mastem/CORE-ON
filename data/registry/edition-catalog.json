@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Edition-level catalog of discoverable Qur'anic resources. Empty catalog means no edition has yet passed the repository's rights and integrity gates.",
+  "policy": {
+    "unit": "edition",
+    "redistribution_requires": [
+      "verified_rights_status",
+      "attribution",
+      "coverage_report",
+      "sha256_for_each_file",
+      "required_content_review"
+    ],
+    "do_not_assume_all_languages_or_editions_are_available": true
+  },
+  "editions": []
+}
