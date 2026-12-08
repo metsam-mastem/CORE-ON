@@ -3,7 +3,7 @@
 > A multilingual, source-grounded research and learning platform for Qur'anic text, translations of meanings, tafsir, recitation, linguistic resources, manuscripts, visual materials, and connected knowledge.
 
 **Architecture decision:** Platform · all discoverable languages/editions · integrity first  
-**Current milestone:** foundation / v0.1.0 (PR in progress)  
+**Current milestone:** foundation / v0.1.0 (PR #1 merged to `main` on 2026-12-08; five integrity tests passed; edition catalog intentionally remains empty)  
 **Default branch:** main
 
 CORE-ON is not merely a collection of downloaded books. It is a platform with three connected but independently governed layers:
