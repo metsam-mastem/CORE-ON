@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://core-on.example/schemas/edition-manifest.schema.json",
+  "title": "CORE-ON Edition Manifest",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "language",
+    "resource_type",
+    "source",
+    "edition",
+    "rights",
+    "coverage",
+    "files"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "resource_type": {
+      "enum": [
+        "quran_text",
+        "translation",
+        "tafsir",
+        "audio",
+        "image",
+        "book",
+        "linguistic_dataset"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "provider",
+        "canonical_url",
+        "retrieved_at"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": true
+    },
+    "edition": {
+      "type": "object",
+      "required": [
+        "version",
+        "title",
+        "creator"
+      ],
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "status",
+        "license",
+        "attribution"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "rights_pending",
+            "link_only",
+            "approved_for_redownload",
+            "approved_for_redistribution",
+            "public_domain_verified",
+            "rejected"
+          ]
+        },
+        "license": {
+          "type": "string"
+        },
+        "attribution": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "status",
+        "declared_units",
+        "present_units"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "unknown",
+            "incomplete",
+            "complete",
+            "disputed"
+          ]
+        },
+        "declared_units": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "present_units": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

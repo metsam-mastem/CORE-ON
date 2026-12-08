@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "id": "tanzil",
+      "name": "Tanzil",
+      "url": "https://tanzil.net/",
+      "resource_types": [
+        "quran_text"
+      ],
+      "status": "discovered",
+      "rights_status": "pending_per_asset",
+      "notes": "Review exact text edition, attribution, and terms before redistribution."
+    },
+    {
+      "id": "quranenc",
+      "name": "QuranEnc",
+      "url": "https://quranenc.com/",
+      "resource_types": [
+        "translation",
+        "tafsir"
+      ],
+      "status": "discovered",
+      "rights_status": "pending_per_edition",
+      "notes": "Inventory languages and editions; verify each edition's conditions."
+    },
+    {
+      "id": "quran_com",
+      "name": "Quran.com",
+      "url": "https://quran.com/",
+      "resource_types": [
+        "quran_text",
+        "translation",
+        "tafsir",
+        "audio"
+      ],
+      "status": "discovered",
+      "rights_status": "pending_per_asset",
+      "notes": "Review API terms and asset-level rights."
+    },
+    {
+      "id": "qul",
+      "name": "Quranic Universal Library",
+      "url": "https://qul.tarteel.ai/",
+      "resource_types": [
+        "translation",
+        "tafsir",
+        "audio",
+        "linguistic_dataset"
+      ],
+      "status": "discovered",
+      "rights_status": "pending_per_asset",
+      "notes": "Useful content-management and edition model; code and data rights are distinct."
+    },
+    {
+      "id": "quranpedia",
+      "name": "Quranpedia",
+      "url": "https://quranpedia.net/",
+      "resource_types": [
+        "quran_text",
+        "translation",
+        "tafsir"
+      ],
+      "status": "discovered",
+      "rights_status": "pending_per_asset",
+      "notes": "Verify official API availability and each content item's terms."
+    },
+    {
+      "id": "fawaz_quran_api",
+      "name": "Quran API dataset",
+      "url": "https://github.com/fawazahmed0/quran-api",
+      "resource_types": [
+        "translation"
+      ],
+      "status": "discovered",
+      "rights_status": "pending_per_edition",
+      "notes": "Dataset aggregation is a discovery lead, not proof of redistribution rights or translation accuracy."
+    },
+    {
+      "id": "spa5k_tafsir_api",
+      "name": "Tafsir API",
+      "url": "https://github.com/spa5k/tafsir_api",
+      "resource_types": [
+        "tafsir"
+      ],
+      "status": "discovered",
+      "rights_status": "pending_per_work",
+      "notes": "Inspect source attribution and rights for each tafsir work."
+    }
+  ]
+}

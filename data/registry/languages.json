@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "policy": {
+    "meaning_of_all": "All languages and editions that can be discovered, identified, legally accessed, and independently verified.",
+    "unit_of_tracking": "language plus edition",
+    "no_unverified_completeness_claims": true,
+    "languages_are_not_complete_until_each_edition_has_a_manifest": true
+  },
+  "editorial_interface_languages": [
+    {"tag": "ar", "name_english": "Arabic", "name_native": "العربية", "status": "initial_editorial_language"},
+    {"tag": "fa", "name_english": "Persian", "name_native": "فارسی", "status": "initial_editorial_language"},
+    {"tag": "en", "name_english": "English", "name_native": "English", "status": "initial_editorial_language"}
+  ],
+  "content_languages": [],
+  "discovery_status": "not_yet_inventoried",
+  "notes": [
+    "The three interface languages above are not a claim that the content catalog is complete in those languages.",
+    "Populate content_languages only after source discovery; attach each translation and tafsir to its own edition manifest.",
+    "Do not infer language availability from a provider's general marketing claim; record exact edition identifiers and observed coverage."
+  ]
+}
